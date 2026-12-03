@@ -1,0 +1,14 @@
+--cpu Cortex-M3
+".\objects\main.o"
+".\objects\leds.o"
+".\objects\exti.o"
+".\objects\delay.o"
+".\objects\usart.o"
+".\objects\adc.o"
+".\objects\dma.o"
+".\objects\startup_stm32f10x_md.o"
+".\objects\system_stm32f10x.o"
+--library_type=microlib --strict --scatter ".\Objects\sdk2027.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\sdk2027.map" -o .\Objects\sdk2027.axf
